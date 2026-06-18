@@ -1,0 +1,1 @@
+# C-Snapshot-Creator\n\n## Overview\nEnterprise-grade snapshot creator implementation in C.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/C-Snapshot-Creator.git\ncd C-Snapshot-Creator\n# Build instructions depend on the language\n```\n

@@ -1,0 +1,1 @@
+#include <stdio.h>\n\nint main() {\n    printf("Starting C-Snapshot-Creator service...\\n");\n    return 0;\n}\n
